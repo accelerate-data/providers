@@ -1,9 +1,9 @@
 {
   "upstreamRepo": "https://github.com/obot-platform/providers.git",
   "upstreamBranch": "main",
-  "upstreamHeadSha": "090929f59422d37b0d3b7254ac7275b63768eeaf",
-  "upstreamVersion": "v0.28.0",
-  "mergeBaseSha": "c569a754f67605c32cff847cbae96f83e4120844",
-  "syncBranch": "sync/upstream-20261110-v0.28.0",
-  "syncTimestamp": "2026-11-10T02:12:00Z"
+  "upstreamHeadSha": "bd94f68a995b453f750b2c2b343ee8e83db0a8b9",
+  "upstreamVersion": "v0.28.2",
+  "mergeBaseSha": "090929f59422d37b0d3b7254ac7275b63768eeaf",
+  "syncBranch": "sync/upstream-20261123-bd94f68",
+  "syncTimestamp": "2026-11-23T06:20:32Z"
 }
